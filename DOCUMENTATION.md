@@ -78,12 +78,3 @@ Plans are in [docs/plans/](docs/plans/). Finished or superseded plans are delete
 | [PLAN_20261115_DRIVER_SEARCH.md](docs/plans/PLAN_20261115_DRIVER_SEARCH.md) | Driver library search: size, sort, brand, impedance, enclosure (#516) |
 | [PLAN_20261116_PASSIVE_RADIATOR_EDITOR.md](docs/plans/PLAN_20261116_PASSIVE_RADIATOR_EDITOR.md) | Passive radiator Select / Info / Edit as the driver's; one editor, both skins (T840, QO946.c115-c120) |
 | [PLAN_20261118_SAVE_AND_UNDO.md](docs/plans/PLAN_20261118_SAVE_AND_UNDO.md) | Save, sync and undo: sync the whole project, Save as a shared checkpoint, then undo history and snapshots (QO946.c248-c249) |
-
-## Records
-
-  Closed records are in [bugs/archive/](bugs/archive/).
-- [docs/LOG.md](docs/LOG.md): change log.
-- [docs/handover/](docs/handover/): session handovers. Superseded ones are in
-  [docs/handover/_archive/](docs/handover/_archive/).
-- [docs/_archive/](docs/_archive/): superseded documents, including the previous architecture
-  document, old code-review notes and the retired `openspec` tree.
